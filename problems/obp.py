@@ -37,7 +37,7 @@ class Environment:
         dataset_dir_path = path.join(path.abspath(path.join(cfp, '../')), 'dataset', 'obp')
         # for i, j in itertools.product((1, 5, 10), (100, 500)):
             # file_name = f'weibull_{i}k_test_{j}'
-        for file_name in ['weibull_5k_train1', 'weibull_5k_train2', 'weibull_1k_train1', 'weibull_1k_train2']:
+        for file_name in ['weibull_1k_test_100', 'weibull_1k_test_500', 'weibull_5k_test_100', 'weibull_5k_test_500', 'weibull_10k_test_100', 'weibull_10k_test_500']:
             fp = path.join(dataset_dir_path, file_name + '.pickle')
             cur_d = []
             for key, ins_dict in pickle.load(open(fp, 'rb')).items():

@@ -3,6 +3,7 @@ import subprocess
 import os
 import glob
 import random
+import sys
 
 def collect_yaml_files(paths):
     config_files = []
@@ -50,7 +51,7 @@ def main():
         for config_path in config_files:
             print(f"[Running main.py with config: {config_path}]", flush=True)
             subprocess.run(
-                ['python', 'main.py', '--config', config_path],
+                [sys.executable, 'main.py', '--config', config_path],
                 check=True
             )
 

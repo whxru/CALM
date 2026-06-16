@@ -228,11 +228,10 @@ class Environment:
     
     def testing_dataset(self):
         res = {}
-        # for n_nodes in [50, 100, 200]:
-            # file_name = f'test{n_nodes}'
-        for n_nodes in [50]:
-            file_name = f"train{n_nodes}"
-            fp = path.join(cfp, '../', 'dataset/op_aco/', file_name + '_dataset.npz')
+        dataset_dir_path = path.join(cfp, '../', 'dataset/op_aco/')
+        for n_nodes in [50, 100, 200]:
+            file_name = f"test{n_nodes}"
+            fp = path.join(dataset_dir_path, file_name + '_dataset.npz')
             res[file_name] = {
                 'instances': coords_to_instance(fp)
             }

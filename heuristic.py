@@ -137,7 +137,7 @@ class HeuristicPolicy:
         return perfs
         
     def __eq__(self, other):
-        return isinstance(other, HeuristicPolicy) and abs(self.perf - other.perf) < 1e-7
+        return isinstance(other, HeuristicPolicy) and self.code.strip() == other.code.strip()
     
     def __hash__(self):
         return hash(self.code)
